@@ -1,0 +1,15 @@
+{
+  "tcp_host": "0.0.0.0",
+  "tcp_port": 5900,
+  "http_host": "0.0.0.0",
+  "http_port": 6900,
+  "log_file": "logs/server_log.jsonl",
+  "stats_file": "data/stats.json",
+  "max_clients": 20,
+  "default_homepage": "index.html",
+  "team_number": "T046",
+  "team_members": [
+    {"name": "Ali Shrateh", "id": "1232775", "section": "2"},
+    {"name": "Yusra Tareq", "id": "1210900", "section": "2"}
+  ]
+}
